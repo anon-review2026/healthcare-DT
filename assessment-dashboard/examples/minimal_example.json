@@ -1,0 +1,29 @@
+{
+  "schema": "dt-assessment",
+  "schema_version": "1.0",
+  "twin": {
+    "name": "Example sepsis early-warning twin",
+    "physical_entity": "ICU patient",
+    "virtual_entity": "Rule-based deterioration model with an ML risk score",
+    "twin_data": "Vital signs and lab values",
+    "services": "Six-hour sepsis risk forecast",
+    "level": "Patient"
+  },
+  "connection": {
+    "direction": "in",
+    "automation": "auto",
+    "frequency": "Near real time",
+    "entity_source": "real",
+    "standards": true
+  },
+  "evidence": {
+    "1a": "verified",
+    "1b": "reported",
+    "2a": "reported",
+    "2c": "reported",
+    "4a": "reported",
+    "V1": "reported",
+    "V4": "reported",
+    "E2": "reported"
+  }
+}

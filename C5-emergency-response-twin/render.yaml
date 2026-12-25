@@ -1,0 +1,9 @@
+# Live demo: [anonymised for review]
+services:
+  - type: web
+    name: emergency-response-twin
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true

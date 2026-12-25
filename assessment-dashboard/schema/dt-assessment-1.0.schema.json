@@ -1,0 +1,373 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dt-assessment-1.0.schema.json",
+  "title": "Healthcare digital twin assessment",
+  "type": "object",
+  "required": [
+    "twin"
+  ],
+  "properties": {
+    "schema": {
+      "const": "dt-assessment"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "twin": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "physical_entity": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "virtual_entity": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "twin_data": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "services": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "level": {
+          "enum": [
+            "Patient",
+            "System",
+            "Coupled"
+          ]
+        }
+      }
+    },
+    "connection": {
+      "type": "object",
+      "properties": {
+        "direction": {
+          "enum": [
+            "none",
+            "in",
+            "both"
+          ]
+        },
+        "automation": {
+          "enum": [
+            "manual",
+            "auto"
+          ]
+        },
+        "frequency": {
+          "enum": [
+            "Offline",
+            "Per event",
+            "Near real time"
+          ]
+        },
+        "entity_source": {
+          "enum": [
+            "real",
+            "sim"
+          ]
+        },
+        "standards": {
+          "type": "boolean"
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "1a": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "1b": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "1c": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "1d": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "2a": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "2b": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "2c": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "2d": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "2e": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "3a": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "3b": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "3c": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "3d": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "4a": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "4b": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "4c": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "4d": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "4e": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "5a": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "5b": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "5c": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "5d": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "V1": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "V2": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "V3": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "V4": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "R1": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "R2": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "R3": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "R4": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "E1": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "E2": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "E3": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "E4": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        },
+        "E5": {
+          "type": "string",
+          "enum": [
+            "none",
+            "reported",
+            "verified"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

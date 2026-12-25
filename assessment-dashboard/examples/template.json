@@ -1,0 +1,128 @@
+{
+  "schema": "dt-assessment",
+  "schema_version": "1.0",
+  "twin": {
+    "name": "My healthcare digital twin",
+    "physical_entity": "",
+    "virtual_entity": "",
+    "twin_data": "",
+    "services": "",
+    "level": "Patient"
+  },
+  "connection": {
+    "direction": "none",
+    "automation": "manual",
+    "frequency": "Offline",
+    "entity_source": "real",
+    "standards": false
+  },
+  "evidence": {
+    "1a": "none",
+    "1b": "none",
+    "1c": "none",
+    "1d": "none",
+    "2a": "none",
+    "2b": "none",
+    "2c": "none",
+    "2d": "none",
+    "2e": "none",
+    "3a": "none",
+    "3b": "none",
+    "3c": "none",
+    "3d": "none",
+    "4a": "none",
+    "4b": "none",
+    "4c": "none",
+    "4d": "none",
+    "4e": "none",
+    "5a": "none",
+    "5b": "none",
+    "5c": "none",
+    "5d": "none",
+    "V1": "none",
+    "V2": "none",
+    "V3": "none",
+    "V4": "none",
+    "R1": "none",
+    "R2": "none",
+    "R3": "none",
+    "R4": "none",
+    "E1": "none",
+    "E2": "none",
+    "E3": "none",
+    "E4": "none",
+    "E5": "none"
+  },
+  "_instructions": "Fill in the twin and connection sections, then set each evidence check to 'none', 'reported' (reported by the developers) or 'verified' (independently verified). Upload the file in the dashboard sidebar. Keys starting with '_' are ignored.",
+  "_allowed_values": {
+    "twin.level": [
+      "Patient",
+      "System",
+      "Coupled"
+    ],
+    "connection.direction": [
+      "none",
+      "in",
+      "both"
+    ],
+    "connection.automation": [
+      "manual",
+      "auto"
+    ],
+    "connection.frequency": [
+      "Offline",
+      "Per event",
+      "Near real time"
+    ],
+    "connection.entity_source": [
+      "real",
+      "sim"
+    ],
+    "connection.standards": [
+      true,
+      false
+    ],
+    "evidence.<id>": [
+      "none",
+      "reported",
+      "verified"
+    ]
+  },
+  "_reference": {
+    "1a": "T1 Software verification: Automated tests exist (core)",
+    "1b": "T1 Software verification: Tests were executed and pass (core)",
+    "1c": "T1 Software verification: Continuous integration runs the tests",
+    "1d": "T1 Software verification: End-to-end or integration tests cover the full workflow",
+    "2a": "T2 Synthetic and internal validity: Outputs checked against known synthetic ground truth or theoretical expectations (core)",
+    "2b": "T2 Synthetic and internal validity: Internal consistency checks (e.g. conservation laws, bookkeeping)",
+    "2c": "T2 Synthetic and internal validity: Scenario outputs move in the clinically expected direction",
+    "2d": "T2 Synthetic and internal validity: Compared with a simple baseline on synthetic data",
+    "2e": "T2 Synthetic and internal validity: Sensitivity or ablation analysis",
+    "3a": "T3 Calibration and uncertainty: The twin outputs uncertainty (intervals, probabilities) (core)",
+    "3b": "T3 Calibration and uncertainty: Uncertainty is assessed quantitatively (coverage, PIT, reliability) (core)",
+    "3c": "T3 Calibration and uncertainty: Updating with new data is shown to improve the forecast",
+    "3d": "T3 Calibration and uncertainty: Behaviour on unusual or out-of-range inputs is characterised",
+    "4a": "T4 Real-data validation: Evaluated on real patient or operational data (core)",
+    "4b": "T4 Real-data validation: Test data come from people or sites not used in development (core)",
+    "4c": "T4 Real-data validation: Compared with a simple baseline (e.g. persistence, chance) (core)",
+    "4d": "T4 Real-data validation: A clinically interpretable metric is reported",
+    "4e": "T4 Real-data validation: External dataset or site",
+    "5a": "T5 Operational or clinical impact: An outcome metric is defined (e.g. door-to-balloon time) (core)",
+    "5b": "T5 Operational or clinical impact: Compared with current practice (core)",
+    "5c": "T5 Operational or clinical impact: Variability reported (repeated runs, confidence intervals)",
+    "5d": "T5 Operational or clinical impact: Measured in a real setting rather than in simulation",
+    "V1": "Validity: Intended use and scope are stated",
+    "V2": "Validity: Model assumptions and simplifications are documented",
+    "V3": "Validity: The population or setting the data represent is described",
+    "V4": "Validity: Limitations are disclosed",
+    "R1": "Reliability: Code is publicly available",
+    "R2": "Reliability: The analysed version is fixed (commit hash or DOI)",
+    "R3": "Reliability: Data provenance is documented (source, licence, checksum)",
+    "R4": "Reliability: Results can be regenerated (fixed seeds, scripted benchmark, container)",
+    "E1": "Ethics and governance: Data are lawfully sourced (licence, consent or de-identification)",
+    "E2": "Ethics and governance: Synthetic, observed and predicted outputs are clearly labelled",
+    "E3": "Ethics and governance: Human oversight is required, with no autonomous diagnosis or treatment advice",
+    "E4": "Ethics and governance: Privacy and security measures match the data used",
+    "E5": "Ethics and governance: Fairness or subgroup effects are considered"
+  }
+}
