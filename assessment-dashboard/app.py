@@ -955,7 +955,7 @@ def render_cases(data: dict):
       <span class="cell part" style="--hue:var(--t2)"> </span> Partly met
       <span class="cell not"> </span> Not met
     </div>
-    <p class="note">Profiles of the five author prototypes, coded from their reports and repositories,
+    <p class="note">Profiles of the five author prototypes, coded from their implementations,
     and of five recently published digital twins, coded from the papers. Load any case from the toolbar
     above to see the checks behind its profile, then compare it with your own twin.</p>
     """
