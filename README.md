@@ -63,7 +63,7 @@ Each folder is the team's original project, unchanged, with its own README, depe
 
 **C1 – Personalized Diabetes Monitoring Twin.** Streamlit app and FastAPI service with what-if lifestyle scenarios, 30-minute glucose forecasts and real-data evaluation with patient-level holdout. Synthetic trajectories can be exported as FHIR R5 Observations.
 
-**C2 – OncoTwin.** A probabilistic patient twin that recalibrates as new scans arrive, forecasts tumour trajectories with 90% intervals and simulates alternative treatment strategies. It has a FastAPI service and a Three.js browser demo.
+**C2 – Cancer Twin.** A probabilistic patient twin that recalibrates as new scans arrive, forecasts tumour trajectories with 90% intervals and simulates alternative treatment strategies. It has a FastAPI service and a Three.js browser demo.
 
 **C3 – Virtual Cardiac Patient Digital Twin.** A six-layer architecture (data acquisition, signal processing, twin core, scenario engine, API, 3D visualisation) with nine what-if scenarios. The 3D viewers in `visualizations/` open directly in a browser.
 
@@ -87,7 +87,7 @@ Then follow the commands for the case you want. Full instructions are in each fo
 | Case | Python | Commands (run from the repository root) |
 |---|---|---|
 | C1 | 3.12 | `cd C1-diabetes-twin && python -m venv .venv && source .venv/bin/activate && pip install -e ".[full,dev]" && streamlit run app.py` |
-| C2 | 3.10–3.12 | `cd C2-oncotwin && python -m venv .venv && source .venv/bin/activate && pip install -e ".[dev]" && make serve` (or open `index.html` for the browser demo) |
+| C2 | 3.10–3.12 | `cd C2-cancer twin && python -m venv .venv && source .venv/bin/activate && pip install -e ".[dev]" && make serve` (or open `index.html` for the browser demo) |
 | C3 | 3.x (not pinned) | `cd C3-cardiac-twin/code && pip install "uvicorn[standard]" fastapi pandas numpy neurokit2 scikit-learn joblib && uvicorn api:app --port 8000`, then open `../visualizations/cardiac_twin_3d_stream.html` |
 | C4 | 3.11 | `cd C4-hospital-twin && docker compose up --build`, or without Docker: `cd C4-hospital-twin/backend && pip install -r requirements.txt && uvicorn app.main:app --port 8000` |
 | C5 | 3.11+ | `cd C5-emergency-response-twin && python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && ./scripts/dev.sh` |
