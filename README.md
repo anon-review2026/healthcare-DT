@@ -6,7 +6,7 @@
 
 This repository contains the source code of the five digital twin prototypes analysed in, and the interactive assessment dashboard developed for:
 
-> *A Multicriteria Assessment Framework for AI-Enabled Healthcare Digital Twins: Evidence from Prototypes and Published Models.* Manuscript submitted to *Digital Twin* (Taylor & Francis).
+> *A Multicriteria Assessment Framework for AI-Enabled Healthcare Digital Twins: Evidence from Prototypes and Published Models.* Manuscript submitted to *Digital Twin*.
 
 The paper uses these prototypes as a multiple-case study, from which it derives a multicriteria assessment framework for healthcare digital twins. The framework is implemented as an interactive dashboard in `assessment-dashboard/`.
 
