@@ -908,7 +908,7 @@ def render_cases(data: dict):
     rows = []
     for i, c in enumerate(data["cases"]):
         if i == 0:
-            rows.append('<tr class="grp"><td colspan="7">Student prototypes (C1–C5)</td></tr>')
+            rows.append('<tr class="grp"><td colspan="7">Author prototypes (C1–C5)</td></tr>')
         elif c.get("group") == "pub" and data["cases"][i - 1].get("group") != "pub":
             rows.append('<tr class="grp"><td colspan="7">Published digital twins (P1–P5)</td></tr>')
         elif i == 5 and "P1" in c["name"]:
@@ -955,7 +955,7 @@ def render_cases(data: dict):
       <span class="cell part" style="--hue:var(--t2)"> </span> Partly met
       <span class="cell not"> </span> Not met
     </div>
-    <p class="note">Profiles of the five student prototypes, coded from their reports and repositories,
+    <p class="note">Profiles of the five author prototypes, coded from their implementations,
     and of five recently published digital twins, coded from the papers. Load any case from the toolbar
     above to see the checks behind its profile, then compare it with your own twin.</p>
     """

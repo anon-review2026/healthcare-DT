@@ -40,7 +40,7 @@ The paper uses these prototypes as a multiple-case study, from which it derives 
 ├── .github/workflows/ci.yml      runs the test suites of C1, C2, C4 and the dashboard
 ├── .streamlit/config.toml        dashboard theme (read by Streamlit Community Cloud)
 ├── C1-diabetes-twin/             Personalized Diabetes Monitoring Twin (DiabetesTwin-AI)
-├── C2-oncotwin/                  OncoTwin: lung cancer patient twin
+├── C2-cancer twin/               A lung cancer patient twin
 ├── C3-cardiac-twin/              Virtual Cardiac Patient Digital Twin
 ├── C4-hospital-twin/             Hospital Digital Twin Simulation Dashboard
 ├── C5-emergency-response-twin/   Emergency Response Twin (coupled patient–hospital)
@@ -56,7 +56,7 @@ Each folder is the team's original project, unchanged, with its own README, depe
 | Case | Domain | Twin level | Simulation core | Role of machine learning | Data |
 |---|---|---|---|---|---|
 | **C1** Diabetes Monitoring Twin | Glucose monitoring and forecasting | Patient | Rule-based 24-hour glucose simulator (meals, activity, stress, sleep) | Random Forest and HistGradientBoosting forecast glucose 30 minutes ahead | Real (PhysioNet CGMacros) and synthetic |
-| **C2** OncoTwin | Lung cancer | Patient | Gompertz tumour growth with therapy kill, acquired chemotherapy resistance and linear-quadratic radiotherapy | Estimates patient-specific parameters; particle-filter data assimilation | Real (TCIA NSCLC-Radiomics) and synthetic |
+| **C2** Cancer Twin | Lung cancer | Patient | Gompertz tumour growth with therapy kill, acquired chemotherapy resistance and linear-quadratic radiotherapy | Estimates patient-specific parameters; particle-filter data assimilation | Real (TCIA NSCLC-Radiomics) and synthetic |
 | **C3** Cardiac Twin | Intraoperative arrhythmia | Patient | Aliev–Panfilov two-variable cardiac excitation model driven by real beat timing | Gradient-boosting classifier separates normal rhythm from atrial fibrillation | Real (VitalDB Arrhythmia Database) |
 | **C4** Hospital Twin | Hospital operations | System | Discrete-event simulation (SimPy) of arrivals, routing, length of stay and overflow | Occupancy forecasting, surge detection, staff-allocation optimisation | Synthetic |
 | **C5** Emergency Response Twin | Pre-hospital cardiac emergencies | Coupled patient–hospital | Rule-based patient progression coupled to a three-hospital capacity model | 1D CNN with clinical rules classifies six ECG rhythm classes; risk forecast drives hospital allocation | Synthetic |
